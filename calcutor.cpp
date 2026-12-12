@@ -2,7 +2,7 @@
 #include <locale.h>
 #include <unistd.h> 
 
-// Creator By Alp2024
+// Creator By Alp
 
 using namespace std;
 
